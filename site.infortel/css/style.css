@@ -1,0 +1,103 @@
+/* Configurações gerais da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #003366; /* Azul corporativo */
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    letter-spacing: 2px;
+    font-size: 28px;
+}
+
+/* Seção da Imagem Grande */
+.banner-section {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.imagem-grande {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover; /* Garante que a imagem não fique esticada */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Seção de Apresentação */
+.apresentacao-section {
+    background-color: #ffffff;
+    padding: 40px;
+    margin-top: 25px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.apresentacao-section h2 {
+    color: #003366;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.apresentacao-section p {
+    font-size: 18px;
+    color: #555555;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Botão do WhatsApp */
+.cta-container {
+    margin-top: 30px;
+}
+
+.botao-whats {
+    display: inline-block;
+    background-color: #25D366; /* Verde oficial do WhatsApp */
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+}
+
+.botao-whats:hover {
+    background-color: #1ebe57;
+    transform: translateY(-2px);
+}
+
+/* Rodapé */
+footer {
+    background-color: #002244;
+    color: #cccccc;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
